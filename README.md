@@ -173,6 +173,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
 | [0486-predict-the-winner](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/0486-predict-the-winner) |
 | [0643-maximum-average-subarray-i](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/0643-maximum-average-subarray-i) |
+| [1046-last-stone-weight](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/1046-last-stone-weight) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Binary Search
 |  |
@@ -337,6 +338,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/0347-top-k-frequent-elements) |
+| [1046-last-stone-weight](https://github.com/Priyanshu7644/Data-Structure-and-Algorithm/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
