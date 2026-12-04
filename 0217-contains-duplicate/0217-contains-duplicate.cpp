@@ -1,8 +1,8 @@
 class Solution {
 public:
     bool containsDuplicate(vector<int>& nums) {
-        unordered_set<int>st(nums.begin(),nums.end());
-        if(st.size()==nums.size()){
+        set<int>s(nums.begin(),nums.end());
+        if(nums.size()==s.size()){
             return false;
         }
         else{
